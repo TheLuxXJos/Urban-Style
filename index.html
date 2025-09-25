@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Style - Tienda de Ropa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 class="brand">URBAN STYLE</h1>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#carrito">Carrito</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Catálogo -->
+  <section id="catalogo">
+    <h2>CATÁLOGO DE PRODUCTOS</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="img/polo.jpg" alt="Polo">
+        <h3>Polo Casual</h3>
+        <p>S/. 50</p>
+        <button onclick="agregarCarrito('Polo Casual', 50)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="img/jeans.jpg" alt="Jeans">
+        <h3>Pantalón Jeans</h3>
+        <p>S/. 80</p>
+        <button onclick="agregarCarrito('Pantalón Jeans', 80)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="img/zapatillas.jpg" alt="Zapatillas">
+        <h3>Zapatillas Urbanas</h3>
+        <p>S/. 120</p>
+        <button onclick="agregarCarrito('Zapatillas Urbanas', 120)">Agregar al carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <section id="carrito">
+    <h2>CARRITO DE COMPRAS</h2>
+    <ul id="lista-carrito"></ul>
+    <p><strong>Total: S/. <span id="total">0</span></strong></p>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>CONTACTO</h2>
+    <form>
+      <label>Nombre:</label>
+      <input type="text" required><br>
+      <label>Email:</label>
+      <input type="email" required><br>
+      <label>Mensaje:</label>
+      <textarea required></textarea><br>
+      <button type="submit">Enviar</button>
+    </form>
+    <p>📍 Dirección: Av. Principal 123, Lima - Perú</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Urban Style © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
